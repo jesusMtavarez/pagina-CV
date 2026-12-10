@@ -1,41 +1,28 @@
+document.addEventListener("DOMContentLoaded", () => {
+    const button = document.querySelector(".layout__menu-toggle");
+    const aside = document.querySelector(".layout__aside");
+    if (!button || !aside) return;
 
-document.addEventListener("DOMContentLoaded", (event) => {
+    const mobile = window.matchMedia("(max-width: 1060px)");
+    const setOpen = (open) => {
+        aside.classList.toggle("layout__aside--visible", open);
+        aside.inert = mobile.matches && !open;
+        button.setAttribute("aria-expanded", String(open));
+        button.setAttribute("aria-label", open ? "Chiudi menu" : "Apri menu");
+    };
 
-
-    let button = document.querySelector(".layout__menu-toggle");
-    let icon_bars = document.querySelector(".layout__menu-toggle .fa-bars");
-    let icon_xmark = document.querySelector(".layout__menu-toggle .fa-xmark");
-    let aside = document.querySelector(".layout__aside");
-
-    button.addEventListener("click", (event) => {
-
-
-        let visible = document.querySelector(".layout__aside--visible");
-
-        if(!visible){
-
-            aside.classList.add("layout__aside--visible");
-            icon_bars.style.opacity = 0;
-            icon_xmark.style.opacity = 1;
-
-        }else{
-
-            aside.classList.remove("layout__aside--visible");
-            icon_bars.style.opacity = 1;
-            icon_xmark.style.opacity = 0;
+    button.addEventListener("click", () => setOpen(button.getAttribute("aria-expanded") !== "true"));
+    document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && button.getAttribute("aria-expanded") === "true") {
+            setOpen(false);
+            button.focus();
         }
     });
-
-    window.addEventListener("resize", () => {
-        let size = parseInt(document.body.clientWidth);
-
-        if(size <= 1060){
-            aside.classList.remove("layout__aside--visible");
-            icon_bars.style.opacity = 1;
-            icon_xmark.style.opacity = 0;
-        }
-
-        
+    mobile.addEventListener("change", () => {
+        const previous = document.activeElement;
+        setOpen(false);
+        if (mobile.matches && aside.contains(previous)) button.focus();
+        if (!mobile.matches && previous === button) aside.querySelector(".menu__link--active")?.focus();
     });
-
+    setOpen(false);
 });

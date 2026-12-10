@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <!--Estolos-->
     <link rel="stylesheet" href="./assetts/fonts/fontawesome-free-6.1.2-web/css/all.min.css">
@@ -16,7 +16,8 @@
       <script src="./assetts/js/menu.js" defer ></script>
 
       
-    <title>Portafolio Jesus M Tavarez</title>
+    <title>Curriculum | Jesus M. Tavarez</title>
+    <link rel="stylesheet" href="./assetts/css/portfolio-content.css">
 </head>
 <body>
     
@@ -31,16 +32,16 @@
               <div class="user-info__general">
 
                     <div class="user-info__container-image">
-                        <img src="./assetts/img/imagen mia.jpg" class="user-info__image" alt="foto del perfil del usuario">
+                        <img src="./assetts/img/imagen mia.jpg" class="user-info__image" alt="Jesus M. Tavarez">
                     </div>
 
                     <h2 class="user-info__name">Jesus M. Tavarez</h2>
-                    <h4 class="user-info__job">desarrollador Web</h4>
+                    <h4 class="user-info__job">Sviluppatore front-end junior</h4>
 
               </div> 
 
               <!--Menu de navegacion--> 
-              <nav class="layout__menu">
+              <nav class="layout__menu" id="menu-principale" aria-label="Navigazione principale">
                 <ul class="menu__list">
 
                     <li class="menu__option">
@@ -52,11 +53,11 @@
                     <li class="menu__option">
                         <a href="sobre-mi.html" class="menu__link ">
                             <i class="menu__icon fa-solid fa-user"></i>
-                            <span class="menu__overlay">Sobre mi</span>
+                            <span class="menu__overlay">Chi sono</span>
                         </a>
                     </li>
                     <li class="menu__option">
-                        <a href="curriculum.html" class="menu__link menu__link--active">
+                        <a href="curriculum.html" class="menu__link menu__link--active" aria-current="page">
                             <i class="menu__icon fa-solid fa-graduation-cap"></i>
                             <span class="menu__overlay">Curriculum</span>
                         </a>
@@ -64,7 +65,7 @@
                     <li class="menu__option">
                         <a href="portafolio.html" class="menu__link">
                             <i class="menu__icon fa-solid fa-briefcase"></i>
-                            <span class="menu__overlay">Portafolio</span>
+                            <span class="menu__overlay">Portfolio</span>
                         </a>
                     </li>
                     <li class="menu__option">
@@ -76,7 +77,7 @@
                     <li class="menu__option">
                         <a href="contacto.html" class="menu__link">
                             <i class="menu__icon fa-solid fa-envelope"></i>
-                            <span class="menu__overlay">Contacto</span>
+                            <span class="menu__overlay">Contatti</span>
                         </a>
                     </li>
                     
@@ -89,17 +90,17 @@
                 <ul class="link__social">
 
                     <li class="social__option">
-                        <a href="https://www.youtube.com/@onebeattheproducer4310" class="social__link">
+                        <a href="https://www.youtube.com/@JMTproduce" class="social__link" aria-label="Youtube">
                             <i class="social__icon fa-brands fa-youtube "></i>
                         </a>
                     </li>
                     <li class="social__option">
-                        <a href="https://www.linkedin.com/in/jesus-manuel-tavarez-4a22b21a7/" class="social__link">
+                        <a href="https://www.linkedin.com/in/jesus-manuel-tavarez-4a22b21a7/" class="social__link" aria-label="LinkedIn">
                             <i class="social__icon fa-brands fa-linkedin "></i>
                         </a>
                     </li>
                     <li class="social__option">
-                        <a href="https://www.instagram.com/jmtenlacasa/?next=%2F" class="social__link">
+                        <a href="https://www.instagram.com/jmtproduce/" class="social__link" aria-label="Instagram">
                             <i class="social__icon fa-brands fa-instagram "></i>
                         </a>
                     </li>
@@ -109,7 +110,7 @@
 
                <!--Boton del curriculum-->
               <div class="user-info__button">
-                <a href="#" class="user-info__btn">Descagar CV</a>
+                <a href="./curriculum.html" class="user-info__btn">Vedi curriculum</a>
               </div>
 
               <!--Pie de pagina--> 
@@ -123,270 +124,47 @@
         </aside>
 
         <!--Menu Responsive-->
-        <div class="layout__menu-toggle">
-            <i class="menu__toggle-icon fa-solid fa-bars"></i>
-            <i class="menu__toggle-icon fa-solid fa-xmark"></i>
-        </div>
+        <button type="button" class="layout__menu-toggle" aria-label="Apri menu" aria-controls="menu-principale" aria-expanded="false">
+            <i class="menu__toggle-icon fa-solid fa-bars" aria-hidden="true"></i>
+            <i class="menu__toggle-icon fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
 
         <!--contenido principal-->
         <main class="layout__content">
-
-            <section class="content__page content__resume">
-              <!--ESTE CONTENIDO CAMBIA EN CADA PAGINA DEL SITIO WEB-->
-
-              <header class="resume__header">
-                <h1 class="resume__title">Curriculum</h1>
-              </header>
-
-             <div class="resume__container">
-
-                    <section class="resume__left">
-                        <header class="resume__subheader">
-                            <h2 class="resume__subtitle"> Formazione</h2>
-                        </header>
-
-                        <div class="resume__timelines">
-
-                            <article class="timelines__timeline">
-                                <header class="timeline__header">
-                                    <h4 class="timeline__year">2007</h4>
-                                    <span class="timeline__company"> Carrefour logistic</span>
-                                </header>
-
-                                <div class="timeline__divider"></div>
-
-                                <div class="timeline__description">
-                                    <h3 class="timeline__title">Operatore logistico</h3>
-                                    <p class="timeline__text">Ho ricoperto ruoli Picking Stoccaggio, Carico Scarico, ho lavorato come Carrellista Conduzione di Piattaforme di Lavoro Mobili
-                                        Elevabili , Gestione Resi, Controllo Qualità, Carico Scarico , </p>
-                                </div>
-                            </article>
-
-                            <article class="timelines__timeline">
-                                <header class="timeline__header">
-                                    <h4 class="timeline__year">2014</h4>
-                                    <span class="timeline__company">SEPHORA K&N</span>
-                                </header>
-
-                                <div class="timeline__divider"></div>
-
-                                <div class="timeline__description">
-                                    <h3 class="timeline__title">Operatore logistico</h3>
-                                    <p class="timeline__text">ho lavorato come Carrellista Conduzione di Piattaforme di Lavoro Mobili
-                                        Elevabili , Gestione Resi, Controllo Qualità, Carico Scarico,  </p>
-                                </div>
-                            </article>
-
-                             <article class="timelines__timeline">
-                                <header class="timeline__header">
-                                    <h4 class="timeline__year">2021</h4>
-                                    <span class="timeline__company">FM LOGISTIC</span>
-                                </header>
-
-                                <div class="timeline__divider"></div>
-
-                                <div class="timeline__description">
-                                    <h3 class="timeline__title">Responsabile di Replenishment
-                                        </h3>
-                                    <p class="timeline__text">FM Logistic, ho ricoperto ruoli di trainer, responsabile di replenishment,
-                                                controllo qualità utilizzo de pc con programmi come Excel e Reflex WMS,  </p>
-                                </div>
-                            </article>
-
-                        </div>
-
-                        <header class="resume__subheader">
-                            <h2 class="resume__subtitle"> Experiencia</h2>
-                        </header>
-
-                        <div class="resume__timelines">
-
-                            <article class="timelines__timeline">
-                                <header class="timeline__header">
-                                    <h4 class="timeline__year">2021</h4>
-                                    <span class="timeline__company">FM logistic</span>
-                                </header>
-
-                                <div class="timeline__divider"></div>
-
-                                <div class="timeline__description">
-                                    <h3 class="timeline__title">Responsabile di Replenishment</h3>
-                                    <p class="timelines__text">FM Logistic, ho ricoperto ruoli di trainer, responsabile di replenishment,
-                                                controllo qualità utilizzo de pc con programmi come Excel e Reflex WMS,</p>
-                                </div>
-                            </article>
-
-                            <article class="timelines__timeline">
-                                <header class="timeline__header">
-                                    <h4 class="timeline__year">2015</h4>
-                                    <span class="timeline__company">youtube</span>
-                                </header>
-
-                                <div class="timeline__divider"></div>
-
-                                <div class="timeline__description">
-                                    <h3 class="timeline__title">BeatMaker</h3>
-                                    <p class="timeline__text">produttore musicale e beatmaker con un canale YouTube dedicato ai miei beat, dove condivido la mia visione sonora e la mia creatività.,  </p>
-                                </div>
-                            </article>
-
-
-                            <article class="timelines__timeline">
-                                <header class="timeline__header">
-                                    <h4 class="timeline__year">2022</h4>
-                                    <span class="timeline__company">sviluppatore web</span>
-                                </header>
-
-                                <div class="timeline__divider"></div>
-
-                                <div class="timeline__description">
-                                    <h3 class="timeline__title">Programmazione</h3>
-                                    <p class="timeline__text">Ho seguito corsi di progettazione web con HTML, CSS e JavaScript, un approfondimento su HTML, un corso di Python.,  </p>
-                                </div>
-                            </article>
-
-                           
-
-                           
-
-                        </div>
-
-
-                    </section>
-
-                    <section class="resume__right">
-
-                        <header class="resume__subheader">
-                            <h2 class="resume__subtitle">Capacità di <span class="subtitle__color">progettazione</span></h2>
-                        </header>
-                        <div class="resume__skills">
-
-                            <article class="skills__title">
-                                <h4 class="skills__text">Operatore Logistico</h4>
-                                <span class="skills__number">90%</span>
-                            </article>
-
-                            <div class="skills__progressbar">
-                                <div class="skills__percentage skills__percentage--p1"></div>
-                            </div>
-                            <article class="skills__title">
-                                <h4 class="skills__text">Problem Solving</h4>
-                                <span class="skills__number">70%</span>
-                            </article>
-
-                            <div class="skills__progressbar">
-                                <div class="skills__percentage skills__percentage--p2"></div>
-                            </div>
-                            <article class="skills__title">
-                                <h4 class="skills__text">soft skills</h4>
-                                <span class="skills__number">60%</span>
-                            </article>
-
-                            <div class="skills__progressbar">
-                                <div class="skills__percentage skills__percentage--3"></div>
-                            </div>
-                            <article class="skills__title">
-                                <h4 class="skills__text">Carrelli Elevatori </h4>
-                                <span class="skills__number">80%</span>
-                            </article>
-
-                            <div class="skills__progressbar">
-                                <div class="skills__percentage skills__percentage--p4"></div>
-                            </div>
-
-                        </div>
-
-                        <header class="resume__subheader">
-                            <h2 class="resume__subtitle">Habilidades de <span class="subtitle__color">codigo</span></h2>
-                        </header>
-                        <div class="resume__skills">
-
-                            <article class="skills__title">
-                                <h4 class="skills__text">HTML</h4>
-                                <span class="skills__number">90%</span>
-                            </article>
-
-                            <div class="skills__progressbar">
-                                <div class="skills__percentage skills__percentage--p5"></div>
-                            </div>
-                            <article class="skills__title">
-                                <h4 class="skills__text">CSS</h4>
-                                <span class="skills__number">70%</span>
-                            </article>
-
-                            <div class="skills__progressbar">
-                                <div class="skills__percentage skills__percentage--p6"></div>
-                            </div>
-                            <article class="skills__title">
-                                <h4 class="skills__text">JAVASCRIPT</h4>
-                                <span class="skills__number">60%</span>
-                            </article>
-
-                            <div class="skills__progressbar">
-                                <div class="skills__percentage skills__percentage--p6"></div>
-                            </div>
-                            <article class="skills__title">
-                                <h4 class="skills__text">CUBASE</h4>
-                                <span class="skills__number">80%</span>
-                            </article>
-
-                            <div class="skills__progressbar">
-                                <div class="skills__percentage skills__percentage--p7"></div>
-                            </div>
-
-                        </div>
-                        <header class="resume__subheader">
-                            <h2 class="resume__subtitle">Areas de <span class="subtitle__color">Conociminetos</span></h2>
-                        </header>
-
-                        <div class=" resume__knowledges">
-                            <ul class="knowledges__list">
-                                <li class="knowledgets__option">Programacion</li>
-                                <li class="knowledgets__option">Desarrollo web</li>
-                                <li class="knowledgets__option">Diseño web</li>
-                                <li class="knowledgets__option">Redes sociales</li>
-                                <li class="knowledgets__option">Comunicacion</li>
-                                <li class="knowledgets__option">Edicion de video</li>
-                                <li class="knowledgets__option">formacion</li>
+            <section class="content__page content__resume curriculum-v2" aria-labelledby="titolo">
+                <header class="resume__header"><h1 class="resume__title" id="titolo">Curriculum</h1></header>
+                <p class="cv-lead resume-intro">Sviluppatore front-end junior. Metto in pratica HTML, CSS e JavaScript costruendo siti e app web legati ai miei interessi.</p>
+                <div class="resume__container">
+                    <div class="resume__left">
+                        <section aria-labelledby="sviluppo"><h2 class="resume-section-title" id="sviluppo">Progetti e formazione</h2>
+                            <ul class="cv-resume-list">
+                                <li><h3>Progetti web personali</h3><p>Campetto NBA, Pop Gaming e Nitro Arcade: tre progetti online su sport, contenuti editoriali e giochi da browser.</p><a href="portafolio.html">Guarda il portfolio</a></li>
+                                <li><h3>Formazione web</h3><p>Corsi di progettazione web con HTML, CSS e JavaScript, approfondimento di HTML e corso introduttivo di Python.</p></li>
                             </ul>
-                        </div>
-
-                    </section>
-                    
-
-             </div>
-             <div class="resume__certificates">
-                <header class="resume__subheader">
-                    <h2 class="resume__subtitle">Certificados</h2>
-                </header>
-                <section class="certificates__container">
-                        <article class="certificates__certificate">
-                            <div class="certificate__logo">
-                                <img src="./assetts/img/certificado-1.png" class="certificate__image" alt="">
-                            </div>
-                            <div class="certificate__content">
-                                <h4 class="certificate__title">Masrter en PHP, SQL, POO, MVC, Laravel, Symfony Wordpress y +</h4>
-                                <span class="certificate__id">ID Verificacion: 7891</span>
-                                <span class="certificate__date">10 Junio 2022</span>
-                            </div>
-                        </article>
-
-                        <article class="certificates__certificate">
-                            <div class="certificate__logo">
-                                <img src="./assetts/img/certificado-1.png" class="certificate__image" alt="">
-                            </div>
-                            <div class="certificate__content">
-                                <h4 class="certificate__title">Masrter en Pruevas Tecnicas: +70 Nuevos Ejercicios de Còdigos  +</h4>
-                                <span class="certificate__id">ID Verificacion: 12235</span>
-                                <span class="certificate__date">10 Mayo 2023</span>
-                            </div>
-                        </article>
+                        </section>
+                    </div>
+                    <div class="resume__right">
+                        <section aria-labelledby="competenze"><h2 class="resume-section-title" id="competenze">Competenze pratiche</h2>
+                            <ul class="cv-resume-list cv-resume-list--skills">
+                                <li><h3>HTML e CSS</h3><p>Struttura delle pagine, layout responsive e stili per desktop e telefono.</p></li>
+                                <li><h3>JavaScript</h3><p>Interazioni, menu e navigazione nei dati delle applicazioni web.</p></li>
+                                <li><h3>Git e GitHub</h3><p>Versionamento del codice e pubblicazione di siti statici su GitHub Pages.</p></li>
+                                <li><h3>Produzione musicale</h3><p>Beatmaking e produzione con Cubase per JMTproduce.</p><a href="portafolio.html#musica">Vai a JMTproduce</a></li>
+                            </ul>
+                        </section>
+                    </div>
+                </div>
+                <section class="resume-history" aria-labelledby="esperienza">
+                    <h2 class="resume-section-title" id="esperienza">Esperienza nella logistica</h2>
+                    <p class="cv-lead">Il mio percorso professionale prima e durante la transizione verso lo sviluppo web.</p>
+                    <ol class="resume__timelines">
+                        <li class="timelines__timeline"><div class="timeline__header"><b class="timeline__year">Attuale</b></div><div class="timeline__divider" aria-hidden="true"></div><div class="timeline__description"><h3 class="timeline__title">Operatore logistico</h3><p class="timeline__text">Programmazione dei viaggi e dei carichi, gestione degli imprevisti di turno, documenti di trasporto e operazioni in SAP e WMS.</p></div></li>
+                        <li class="timelines__timeline"><div class="timeline__header"><time class="timeline__year" datetime="2021">2021</time><span class="timeline__company">FM Logistic</span></div><div class="timeline__divider" aria-hidden="true"></div><div class="timeline__description"><h3 class="timeline__title">Responsabile replenishment</h3><p class="timeline__text">Rifornimento, formazione sul campo e controllo qualità. Uso di Excel e Reflex WMS.</p></div></li>
+                        <li class="timelines__timeline"><div class="timeline__header"><time class="timeline__year" datetime="2014">2014</time><span class="timeline__company">Sephora / K&amp;N</span></div><div class="timeline__divider" aria-hidden="true"></div><div class="timeline__description"><h3 class="timeline__title">Operatore logistico</h3><p class="timeline__text">Movimentazione merce, resi, controllo qualità e preparazione delle spedizioni.</p></div></li>
+                        <li class="timelines__timeline"><div class="timeline__header"><time class="timeline__year" datetime="2007">2007</time><span class="timeline__company">Carrefour Logistic</span></div><div class="timeline__divider" aria-hidden="true"></div><div class="timeline__description"><h3 class="timeline__title">Operatore logistico</h3><p class="timeline__text">Picking, stoccaggio, carico e scarico, gestione resi.</p></div></li>
+                    </ol>
                 </section>
-
-            </div>
-
             </section>
-
         </main>
 
 
