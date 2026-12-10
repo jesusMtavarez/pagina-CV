@@ -5,6 +5,7 @@
 .layout__menu-toggle[aria-expanded="true"] .fa-bars { opacity: 0; }
 .layout__menu-toggle[aria-expanded="true"] .fa-xmark { opacity: 1; }
 .page--intro { padding-inline: clamp(2rem,4vw,5rem); }
+.intro__portrait { display: none; }
 .page--intro .page__name { line-height: 1.15; font-size: clamp(3rem,5vw,6rem); }
 .page--intro .page__job { margin-block: 0; color: #50636a; }
 .intro__copy { max-width: 41ch; margin: 1.5rem auto 0; color: #46595f; font-size: 1.6rem; }
@@ -26,6 +27,18 @@
 .cv-project a { display: inline-flex; align-items: center; align-self: flex-start; min-height: 4.4rem; padding-top: .6rem; margin-top: auto; color: #086780; font-weight: 650; text-decoration: underline; text-underline-offset: .25em; }
 .cv-music { border-top: 1px solid #cfe5ea; padding-top: 2rem; }
 @media (max-width: 1060px) {
+  .intro__portrait {
+    display: block;
+    flex: none;
+    width: clamp(10rem, 29vw, 14rem);
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+    object-position: 20% 46%;
+    margin: 0 auto 1.75rem;
+    border: 3px solid #04b4e0;
+    border-radius: 50%;
+  }
   .layout__aside:not(.layout__aside--visible) { visibility: hidden; }
   .content__about, .content__portfolio { padding-bottom: 4rem; }
 }
