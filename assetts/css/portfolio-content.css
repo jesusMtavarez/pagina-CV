@@ -86,3 +86,21 @@
   .curriculum-v2 .resume__container { flex-direction: column; }
   .curriculum-v2 .resume__right { padding-left: 0; }
 }
+
+.cv-project-links { display: flex; flex-wrap: wrap; column-gap: 1.6rem; }
+.case-demo { scroll-margin-block-start: 1.75rem; padding: clamp(1.25rem, 3vw, 2rem); background: #e8f8fc; border: 1px solid #cfe5ea; border-radius: 1rem; }
+.case-demo ol { list-style: decimal; padding-inline-start: 2rem; margin-block: .9rem 1.35rem; }
+.case-demo li + li { margin-top: .55rem; }
+.case-demo figure { margin: 1.35rem 0 1.1rem; }
+.case-demo figure img { display: block; width: 100%; height: auto; border-radius: .65rem; }
+.case-demo figcaption { margin-top: .55rem; font-size: 1.3rem; color: #435960; }
+.case-demo p + p { margin-top: .65rem; }
+
+.resume-download { margin: 0 0 2.2rem; }
+
+.cv-blog .case-cover { position: relative; min-height: 0; height: clamp(18rem, 26vw, 23rem); overflow: hidden; }
+.case-cover__shot { width: min(58%, 19rem); height: 100%; margin-inline: auto; object-fit: cover; object-position: top; }
+.cv-blog .case-cover .article__category { z-index: 1; background: #fff; color: #233843; }
+.case-project-shot { margin: 1.65rem 0 2.2rem; }
+.case-project-shot img { display: block; width: min(100%, 30rem); height: auto; margin: 0 auto; border: 1px solid #cfe5ea; border-radius: 1.2rem; }
+.case-project-shot figcaption { margin-top: .6rem; color: #435960; font-size: 1.3rem; text-align: center; }

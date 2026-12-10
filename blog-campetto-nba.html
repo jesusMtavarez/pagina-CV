@@ -135,6 +135,26 @@
                 <article class="case-article" aria-labelledby="titolo">
                     <a class="case-back" href="blog.html">Tutti gli articoli</a>
                     <header><p class="cv-label">Note di progetto · Campetto NBA</p><h1 id="titolo">Dai risultati al fantabasket: come è cresciuto Campetto NBA</h1><p class="cv-lead">Il percorso dai punteggi della notte ai profili dei giocatori, fino a una rosa da 12 con 100 crediti.</p></header>
+                    <section class="case-demo" id="provalo" aria-labelledby="titolo-prova">
+                        <p class="cv-label">PROVA GUIDATA · CIRCA 20 SECONDI</p>
+                        <h2 id="titolo-prova">Dal risultato alla scheda del giocatore</h2>
+                        <ol>
+                            <li>Apri Campetto e vai su <strong>Partite</strong>. Se non ci sono finali, usa <strong>Giorno precedente</strong>.</li>
+                            <li>Tocca il risultato di una partita finita per aprire il <strong>Tabellino</strong>.</li>
+                            <li>Tocca il <strong>nome di un giocatore</strong> per vederne le statistiche. Usa <strong>Torna al tabellino</strong> per rientrare nella stessa partita.</li>
+                        </ol>
+                        <a class="cv-button" href="https://campetto-nba.com/">Apri Campetto e prova</a>
+                        <figure>
+                            <img src="./assetts/img/campetto-tabellino.jpg" width="1032" height="785" alt="Tabellino Campetto: Spurs 109, Grizzlies 91; nella tabella dei giocatori compare Victor Wembanyama.">
+                            <figcaption>Esempio reale: Spurs–Grizzlies, 9 dicembre 2026 (ora italiana). Dati ESPN.</figcaption>
+                        </figure>
+                        <p><strong>Cosa ho deciso:</strong> rendere cliccabili i nomi nel tabellino e dare un ritorno diretto alla partita, senza far ripartire la ricerca.</p>
+                        <p><strong>Come l’abbiamo verificato:</strong> abbiamo aperto Spurs–Grizzlies da Partite, controllato le statistiche di Wembanyama e usato <em>Torna al tabellino</em> per ritrovare lo stesso risultato.</p>
+                    </section>
+                    <figure class="case-project-shot">
+                        <img src="./assetts/img/blog-campetto-nba-mobile.jpg" width="720" height="1290" alt="Menu mobile di Campetto NBA con le sezioni Partite, Giocatori e FantaCampetto." loading="lazy">
+                        <figcaption>Campetto NBA su telefono: dal menu si accede a partite, giocatori e FantaCampetto.</figcaption>
+                    </figure>
                     <section><h2>Partire dal punteggio</h2><p>Mi piace seguire la NBA, ma quando leggo un risultato la prima cosa che voglio capire è chi ha fatto la differenza. Per questo ho voluto collegare tre schermate: dalla partita si passa al tabellino, e da lì si può cliccare sul nome di un giocatore per aprire il profilo e vedere le sue statistiche. È una scelta piccola, ma cambia la navigazione: non serve interrompere la lettura per cercare il giocatore altrove.</p></section><section><h2>Il problema del quintetto</h2><p>La prima versione del fantabasket permetteva di scegliere solo cinque giocatori. Se uno era infortunato o non scendeva in campo, quella rosa non lasciava spazio per un cambio. Per FantaCampetto ho voluto cinque titolari e sette riserve, con un budget di cento crediti virtuali. I prezzi si basano sul rendimento della stagione: prendere i nomi più forti in ogni ruolo non basta, bisogna lasciare spazio anche alla panchina.</p></section><section><h2>Cosa abbiamo provato</h2><p>Nello sviluppo con supporto dell’IA abbiamo controllato il percorso dalla partita al profilo e il comportamento della rosa: dodici giocatori, un cambio compatibile con il ruolo, salvataggio della squadra e ricaricamento. Abbiamo separato il costo di un giocatore dai punti che produce nel gioco. Se mancano dati, il catalogo usa un prezzo provvisorio invece di far sparire il giocatore.</p></section><section><h2>Cosa porto da questo progetto</h2><p>Ho imparato a formulare richieste a partire dal problema dell’utente. «Aggiungi sette posti» era solo una parte del lavoro: bisognava capire chi può sostituire chi, come rispettare il budget e come avvisare quando una scelta non è possibile. Sono quelle regole, più della grafica, a rendere utilizzabile il gioco.</p></section>
                     <div class="cv-actions"><a class="cv-button" href="https://campetto-nba.com/">Visita Campetto NBA</a><a class="cv-button cv-button--outline" href="blog.html">Torna al blog</a></div>
                 </article>
